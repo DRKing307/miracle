@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# 数据文件
+*.xlsx
+*.csv
+*.npz
+*.json
+*.db
+*.sqlite
+
+# 输出文件夹
+output/
+predictions/
+
+# 模型权重
+*.h5
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.onnx
+*.safetensors
+models/
+checkpoints/
+
+# 环境配置
+.env
+.venv/
+venv/
+env/
+*.env
+
+# IDE配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 日志和临时文件
+*.log
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# 备份文件
+*.bak
+*.backup
+*.old
