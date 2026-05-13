@@ -6,29 +6,6 @@ __pycache__/
 .Python
 *.egg-info/
 
-# 数据文件
-*.xlsx
-*.csv
-*.npz
-*.json
-*.db
-*.sqlite
-
-# 输出文件夹
-output/
-predictions/
-
-# 模型权重
-*.h5
-*.ckpt
-*.pt
-*.pth
-*.bin
-*.onnx
-*.safetensors
-models/
-checkpoints/
-
 # 环境配置
 .env
 .venv/
